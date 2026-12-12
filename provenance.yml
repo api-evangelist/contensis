@@ -107,6 +107,9 @@ artifacts:
   heartbeat/2026-11-27.yml:
     method: unknown
     evidence: no authorship recorded
+  heartbeat/2026-12-04.yml:
+    method: unknown
+    evidence: no authorship recorded
   integrations/_index.yml:
     method: generated
     evidence: carries an API Evangelist house phrase
@@ -116,7 +119,7 @@ artifacts:
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-28T064118.yml:
+  kin/checks-2026-12-05T031613.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -167,21 +170,6 @@ artifacts:
   kin/score-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/score-2026-10-30T164151.yml:
-    method: generated
-    evidence: Kin Score snapshot written by score.rb
-  kin/score-2026-10-31T095417.yml:
-    method: generated
-    evidence: Kin Score snapshot written by score.rb
-  kin/score-2026-11-01T171331.yml:
-    method: generated
-    evidence: Kin Score snapshot written by score.rb
-  kin/score-2026-11-01T200237.yml:
-    method: generated
-    evidence: Kin Score snapshot written by score.rb
-  kin/score-2026-11-02T082323.yml:
-    method: generated
-    evidence: Kin Score snapshot written by score.rb
   kin/score-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
@@ -192,6 +180,9 @@ artifacts:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-11-28T064118.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-12-05T031613.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   lifecycle/contensis-lifecycle.yml:
@@ -206,6 +197,9 @@ artifacts:
   mcp/contensis-mcp.yml:
     method: derived
     evidence: declared in the artifact
+  open-source/contensis-open-source.yml:
+    method: unknown
+    evidence: no authorship recorded
   openapi/_original/contensis-openapi.yml:
     method: harvested
     evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
@@ -222,15 +216,27 @@ artifacts:
   openapi/contensis-taxonomy-api-openapi.yml:
     method: derived
     evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  overlays/contensis-content-types-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/contensis-content-types-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/contensis-entries-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/contensis-entries-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/contensis-projects-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/contensis-projects-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/contensis-taxonomy-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/contensis-taxonomy-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
